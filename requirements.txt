@@ -1,0 +1,8 @@
+mlx-lm
+datasets
+huggingface_hub
+pyyaml
+tqdm
+matplotlib
+reportlab
+pillow

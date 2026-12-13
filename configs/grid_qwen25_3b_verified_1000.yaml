@@ -1,0 +1,20 @@
+model: mlx-community/Qwen2.5-3B-Instruct-4bit
+train: true
+fine_tune_type: lora
+data: data/splits/verified_1000
+adapter_path: adapters/qwen25_3b_verified_1000_s42
+seed: 42
+num_layers: 16
+batch_size: 2
+iters: 1000
+val_batches: 25
+learning_rate: 1.0e-05
+max_seq_length: 512
+grad_checkpoint: true
+steps_per_report: 50
+steps_per_eval: 200
+save_every: 500
+lora_parameters:
+  rank: 8
+  scale: 16.0
+  dropout: 0.05
